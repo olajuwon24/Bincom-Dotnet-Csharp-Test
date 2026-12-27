@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "shell",
+      "command": "dotnet build \"${workspaceFolder}/Bincom-Dotnet-CSharp-Test.csproj\" --no-restore",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "run",
+      "type": "shell",
+      "command": "dotnet run --project \"${workspaceFolder}/Bincom-Dotnet-CSharp-Test.csproj\"",
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+      },
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}
